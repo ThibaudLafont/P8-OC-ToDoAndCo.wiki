@@ -2,13 +2,26 @@
 This project use Symfony and this wiki will treat about the app structure and operations.
 I will also detail how you can maintain the project and how you can properly evolve it.
 
+### Project
 #### Technos
 - Symfony 3.4 
     - Doctrine
     - Twig 
 - PHPunit
 - Composer
-
+#### Structure
+    app/
+      Resources/     # Twig templates
+      config/        # YAML config files
+    assets/          # Additional resources (UML, prework)
+    bin/             # CLI scripts
+    src/
+      AppBundle/     # Source code 
+    tests/           # App testing
+      AppBundle/     # Unit tests
+      Functionnal/   # Functionnal tests
+    var/
+    web/             # Web server root path
 
 #### Usefull links
 - [Symfony Best Practices](https://symfony.com/doc/3.4/best_practices/index.html)
