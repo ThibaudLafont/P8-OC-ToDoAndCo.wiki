@@ -10,6 +10,8 @@ I will also detail how you can maintain the project and how you can properly evo
 - PHPunit
 - Composer
 #### Structure
+A first approach necessite to understand Symfony app structure. You can find main folders utility here, I will detail the content for some of them in related section, like `tests/Functionnal`.
+
     app/
       Resources/     # Twig templates
       config/        # YAML config files
