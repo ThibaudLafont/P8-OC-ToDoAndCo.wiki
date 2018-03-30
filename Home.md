@@ -1,19 +1,14 @@
-#### Summary
-This project use Symfony and this wiki will treat about the app structure and operations.
-I will also detail how you can maintain the project and how you can properly evolve it.
+Bienvenue sur le wiki de ToDo And Co. Nous aborderons plusieurs points : l'installation du projet, les tests unitaires et fonctionnels ainsi que le système d'authentification.
 
-### Project
-In any evolution you must follow the [Symfony Best Practices](https://symfony.com/doc/3.4/best_practices/index.html).
+### Général
+Le projet utilise le Symfony dans sa version 3.4.     
+Si vous débutez sur ce Framework je vous laisse un ensemble de liens intéressants vers la documentation officielle : 
+- [Documentation Symfony 3.4](https://symfony.com/doc/3.4/index.html)
+- [Symfony Best Practices](https://symfony.com/doc/3.4/best_practices/index.html)
+- [Symfony et Fondamentaux HTTP](https://symfony.com/doc/3.4/introduction/http_fundamentals.html)
 
-#### Technos
-Project use following technologies : 
-- Symfony 3.4 
-    - Doctrine
-    - Twig 
-- PHPunit
-- Composer
-#### Structure
-A first approach necessite to understand Symfony app structure. You can find main folders utility here, I will detail the content for some of them in related section, like `tests/Functionnal`.
+### Structure générale du dépôt
+Nous reviendrons plus en détail sur la composition certains des dossiers, mais vous pouvez trouver ici l'utilité des différents dossiers de ce dépôt.
 
     app/
       Resources/     # Twig templates
@@ -25,5 +20,5 @@ A first approach necessite to understand Symfony app structure. You can find mai
     tests/           # App testing
       AppBundle/     # Unit tests
       Functionnal/   # Functionnal tests
-    var/
+    var/    
     web/             # Web server root path
