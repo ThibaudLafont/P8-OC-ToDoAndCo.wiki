@@ -13,7 +13,8 @@ Nous reviendrons plus en détail sur la composition certains des dossiers, mais 
     app/
       Resources/     # Twig templates
       config/        # YAML config files
-    assets/          # Additional resources (UML, prework)
+    assets/          # Additional resources 
+      UML/           # UML diagrams
     bin/             # CLI scripts
     src/
       AppBundle/     # Source code 
