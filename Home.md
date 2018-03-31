@@ -22,6 +22,3 @@ Nous reviendrons plus en détail sur la composition certains des dossiers, mais 
       Functionnal/   # Functionnal tests
     var/    
     web/             # Web server root path
-
-### Liens à intégrer
-[Securité implémentation](https://symfony.com/doc/3.4/security.html)
