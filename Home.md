@@ -23,3 +23,8 @@ Nous reviendrons plus en détail sur la composition certains des dossiers, mais 
       Functionnal/   # Functionnal tests
     var/    
     web/             # Web server root path
+
+### Diagrammes
+Les diagrammes UML seront présentés tout au long de se wiki. Vous pouvez tous les retrouver dans le dossier `assets/UML/`.      
+Voici le diagramme de classe de l'application : 
+![Diagramme de classe ToDo and Co](https://raw.githubusercontent.com/ThibaudLafont/P8-OC-ToDoAndCo/master/assets/UML/src_class_diagram.jpg)
