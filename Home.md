@@ -21,7 +21,8 @@ Nous reviendrons plus en détail sur la composition certains des dossiers, mais 
     tests/           # App testing
       AppBundle/     # Unit tests
       Functionnal/   # Functionnal tests
-    var/    
+    var/             # Cache & Session
+    vendor/          # Dependencies
     web/             # Web server root path
 
 ### Diagrammes
